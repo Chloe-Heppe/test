@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<p id="result"></p>
+number1:<input type="Number" id="num1" value="e" />
+number2:<input type="Number" id="num2" value="e"/>
+number3:<input type="Number" id="num3" value="e"/>
+    
+<button type="submit" onclick="Calculate()">Calculate</button>
+
+<script>
+
+function Calculate(){
+
+
+var num1 =Number( document.getElementById("num2").value);
+var num2 =Number( document.getElementById("num2").value);
+var num3 =Number( document.getElementById("num3").value);
+
+var sum= num1+num2+num3;
+
+document.getElementById("result").innerHTML=sum;
+
+}
+</script>
+
+
+
+
+
+
+</body>
+</html>
